@@ -1,0 +1,562 @@
+.screen {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 52px 60px 72px;
+  animation: rc-fadein 0.4s ease;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.headerText {
+  flex: 1;
+  min-width: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.eyebrow {
+  font: 600 11px/1 'Inter';
+  letter-spacing: 1.4px;
+  color: var(--olive);
+  text-transform: uppercase;
+}
+
+.title {
+  font: 600 28px/1.2 'Inter';
+  letter-spacing: -0.4px;
+  color: var(--ink);
+  margin: 10px 0 4px;
+}
+
+.subtitle {
+  font: 400 15px/1.5 'Inter';
+  color: var(--sub);
+  max-width: 560px;
+}
+
+/* ── Input drop zone ─────────────────────────────────────── */
+.dropZone {
+  margin-top: 30px;
+  border: 2px dashed var(--line2);
+  border-radius: 20px;
+  background: var(--surface);
+  padding: 72px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.dropIconCircle {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: var(--sand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--olive-deep);
+}
+
+.dropTitle {
+  font: 600 17px/1.3 'Inter';
+  color: var(--ink);
+  margin-top: 18px;
+}
+
+.dropHint {
+  font: 400 13px/1.4 'Inter';
+  color: var(--sub);
+  margin-top: 6px;
+}
+
+.dropCta {
+  margin-top: 20px;
+  background: var(--brand);
+  color: var(--brand-ink);
+  font: 600 13px/1 'Inter';
+  padding: 12px 22px;
+  border-radius: 10px;
+}
+
+/* ── File tab + preview ──────────────────────────────────── */
+.fileTab {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 30px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.fileTabName {
+  flex: 1;
+  min-width: 0;
+  font: 600 13.5px/1.3 'Inter';
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.previewWrap {
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface2);
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.previewInner {
+  position: relative;
+  display: inline-flex;
+  line-height: 0;
+}
+
+.previewImg {
+  max-width: 100%;
+  max-height: 240px;
+  border-radius: 8px;
+  object-fit: contain;
+  /* Stored pixel order (ignore EXIF) so the broken-MCU overlay lands on the
+     right blocks — the MCU grid is reported in stored geometry. */
+  image-orientation: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.overlayBox {
+  fill: rgba(192, 86, 74, 0.28);
+  stroke: var(--error);
+  stroke-width: 6;
+}
+
+/* MCU analysis summary tiles */
+.statGrid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.statCell {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 16px 14px;
+  text-align: center;
+}
+
+.statValue {
+  font: 600 20px/1.1 'Inter';
+  color: var(--ink);
+}
+
+.statLabel {
+  margin-top: 5px;
+  font: 500 11px/1.2 'Inter';
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+/* Manual shift control row */
+.shiftRow {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.shiftControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.shiftValue {
+  min-width: 46px;
+  text-align: center;
+  font: 600 15px/1 'Inter';
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.navBtn {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.navBtn:hover:not(:disabled) {
+  background: var(--sand);
+  border-color: var(--line2);
+}
+
+.navBtn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.optionRow:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* ── Stage heading ───────────────────────────────────────── */
+.stageBlock {
+  margin-top: 28px;
+}
+
+.stageTitle {
+  font: 600 17px/1.3 'Inter';
+  color: var(--ink);
+}
+
+.stageSub {
+  font: 400 13px/1.5 'Inter';
+  color: var(--sub);
+  margin-top: 5px;
+}
+
+/* ── Section label + break-navigator row text ────────────── */
+.sectionLabel {
+  margin-top: 22px;
+  font: 600 12px/1 'Inter';
+  letter-spacing: 0.8px;
+  color: var(--faint);
+  text-transform: uppercase;
+}
+
+.checkName {
+  font: 600 14px/1.3 'Inter';
+  color: var(--ink);
+}
+
+.checkDesc {
+  font: 400 12px/1.4 'Inter';
+  color: var(--sub);
+  margin-top: 2px;
+}
+
+/* ── Cards / recommendation ──────────────────────────────── */
+.card {
+  margin-top: 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  padding: 24px 26px;
+  box-shadow: 0 24px 48px -30px rgba(30, 42, 37, 0.28);
+  animation: rc-fadein 0.45s ease;
+}
+
+.cardHeaderRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.cardTitle {
+  font: 600 16px/1.3 'Inter';
+  color: var(--ink);
+}
+
+.cardText {
+  font: 400 13px/1.55 'Inter';
+  color: var(--sub);
+  margin-top: 6px;
+}
+
+/* ── Color tool options ──────────────────────────────────── */
+.optionRow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.optionRow[data-selected='true'] {
+  border-color: var(--brand);
+  background: var(--sand);
+}
+
+.optionName {
+  font: 600 13.5px/1.3 'Inter';
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.optionDesc {
+  font: 400 12px/1.45 'Inter';
+  color: var(--sub);
+  margin-top: 2px;
+}
+
+.badge {
+  font: 600 9.5px/1 'Inter';
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--olive-deep);
+  background: var(--mint);
+  padding: 4px 7px;
+  border-radius: 999px;
+  margin-left: 8px;
+}
+
+/* ── Notes ───────────────────────────────────────────────── */
+.errorNote {
+  margin-top: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--error-bg);
+}
+
+.errorText {
+  font: 400 12.5px/1.5 'Inter';
+  color: var(--error);
+  word-break: break-word;
+}
+
+/* ── Busy (repairing / applying) ─────────────────────────── */
+.busyWrap {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.busySpinner {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3px solid var(--line2);
+  border-top-color: var(--brand);
+  animation: rc-sweep 0.85s linear infinite;
+}
+
+/* ── Compare + done ──────────────────────────────────────── */
+.compareWrap {
+  margin-top: 10px;
+}
+
+.compareToolbar {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.zoomGroup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.zoomLevel {
+  min-width: 46px;
+  padding: 7px 8px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--sub);
+  font: 600 11.5px/1 'Inter';
+  cursor: pointer;
+  text-align: center;
+}
+
+.zoomLevel:hover:not(:disabled) {
+  border-color: var(--line2);
+  background: var(--sand);
+}
+
+.zoomLevel:disabled {
+  cursor: default;
+}
+
+.toolBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--sub);
+  font: 600 12px/1 'Inter';
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.toolBtn:hover:not(:disabled) {
+  border-color: var(--line2);
+  background: var(--sand);
+}
+
+.toolBtn[data-active='true'] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+
+.toolBtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.doneMeta {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.doneMetaLabel {
+  font: 600 11px/1 'Inter';
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.doneMetaName {
+  font: 600 13.5px/1.3 'Inter';
+  color: var(--ink);
+  margin-top: 4px;
+  word-break: break-all;
+}
+
+.ctaRow {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.spacer {
+  flex: 1;
+}
+
+/* Break-point navigator (one-at-a-time JVRT workflow) */
+.breakBar {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.breakHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.breakChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  max-height: 96px;
+  overflow-y: auto;
+}
+
+.breakChip {
+  position: relative;
+  min-width: 34px;
+  height: 28px;
+  padding: 0 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--sub);
+  font: 600 12px/1 'Inter';
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.breakChip:hover:not(:disabled) {
+  border-color: var(--line2);
+  background: var(--sand);
+}
+
+.breakChip[data-active='true'] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+
+.breakChip[data-kind='suspect'] {
+  border-style: dashed;
+}
+
+.breakChip[data-kind='manual'] {
+  border-color: var(--brand);
+}
+
+.breakChip:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.breakChipDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--success);
+  flex-shrink: 0;
+}

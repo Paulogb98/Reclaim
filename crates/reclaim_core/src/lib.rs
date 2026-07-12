@@ -1,0 +1,23 @@
+pub mod config;
+pub mod correction;
+pub mod device;
+pub mod errors;
+pub mod file_headers;
+pub mod formats;
+pub mod formats_cache;
+pub mod health;
+pub mod mcu;
+pub mod models;
+pub mod recovery;
+pub mod repair;
+pub mod security;
+pub mod telemetry;
+pub mod validation;
+pub mod ffi;
+
+pub use errors::{RecoveryError, Result};
+pub use models::{RecoveryConfig, FileFormat, RecoveryStats};
+pub use health::{HealthChecker, HealthStatus};
+pub use telemetry::RecoveryTelemetry;
+pub use device::DeviceRateLimiter;
+pub use security::{SecurityContext, SecurityReport};

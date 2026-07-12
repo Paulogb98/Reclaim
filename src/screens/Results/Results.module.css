@@ -1,0 +1,53 @@
+.screen {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 44px 60px;
+  animation: rc-fadein 0.4s ease;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.eyebrow {
+  font: 600 11px/1 'Inter';
+  letter-spacing: 1.4px;
+  color: var(--olive);
+  text-transform: uppercase;
+}
+
+.title {
+  font: 600 28px/1.2 'Inter';
+  letter-spacing: -0.4px;
+  color: var(--ink);
+  margin: 10px 0 4px;
+}
+
+.subtitle {
+  font: 400 15px/1.4 'Inter';
+  color: var(--sub);
+}
+
+.grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 14px;
+}
+
+.tile {
+  aspect-ratio: 1;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: repeating-linear-gradient(135deg, var(--stripe1), var(--stripe1) 9px, var(--stripe2) 9px, var(--stripe2) 18px);
+  display: flex;
+  align-items: flex-end;
+  padding: 10px;
+}
+
+.tileLabel {
+  font: 500 10px/1 ui-monospace, monospace;
+  color: var(--faint);
+}

@@ -1,0 +1,71 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  line-height: 1;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  background: transparent;
+  color: inherit;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+/* sizes */
+.sm {
+  padding: 8px 14px;
+  font-size: 12px;
+  border-radius: 8px;
+}
+.md {
+  padding: 12px 18px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+.lg {
+  padding: 15px 34px;
+  font-size: 15px;
+  border-radius: 12px;
+}
+
+/* variants */
+.primary {
+  background: var(--brand);
+  color: var(--brand-ink);
+}
+
+.outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line2);
+}
+
+.link {
+  background: transparent;
+  color: var(--brand);
+  padding: 0;
+}
+
+.onDark {
+  background: #f2f0e4;
+  color: #22362f;
+}
+
+.onDarkOutline {
+  background: transparent;
+  color: #f2f0e4;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ghostOnDark {
+  background: transparent;
+  color: rgba(242, 240, 228, 0.72);
+  padding: 0;
+  font-weight: 500;
+}

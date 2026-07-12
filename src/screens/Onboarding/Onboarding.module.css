@@ -1,0 +1,90 @@
+.stepLabel {
+  font: 600 11px/1 'Inter';
+  letter-spacing: 1.4px;
+  color: rgba(242, 240, 228, 0.72);
+  text-transform: uppercase;
+}
+
+.heading {
+  font: 600 30px/1.2 'Inter';
+  letter-spacing: -0.5px;
+  color: #f2f0e4;
+  margin: 16px 0 0;
+}
+
+.headingSm {
+  font: 600 26px/1.2 'Inter';
+  letter-spacing: -0.4px;
+  color: #f2f0e4;
+  margin: 24px 0 0;
+}
+
+.subtitle {
+  font: 400 15px/1.6 'Inter';
+  color: rgba(242, 240, 228, 0.8);
+  margin: 14px 0 0;
+  max-width: 420px;
+}
+
+.buttonRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.languageRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.languageOption {
+  flex: 1;
+  text-align: center;
+  font: 600 13px/1 'Inter';
+  padding: 11px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.iconCircle {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 26px;
+  color: #f2f0e4;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.dot {
+  height: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+}
+
+.readyCircle {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  color: #f2f0e4;
+}

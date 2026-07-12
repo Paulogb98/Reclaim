@@ -1,0 +1,127 @@
+:root {
+  --bg: #f7f6f1;
+  --surface: #ffffff;
+  --surface2: #f2f0e4;
+  --ink: #1e2a25;
+  --sub: #5c6660;
+  --faint: #8a938d;
+  --line: #e7e4d9;
+  --line2: #d9d6cb;
+  --brand: #22362f;
+  --brand-ink: #f2f0e4;
+  --olive: #7c7050;
+  --olive-deep: #5f5539;
+  --sand: #ede7d3;
+  --mint: #e4ede6;
+  --active-bg: #ede7d3;
+  --active-ink: #3a4f35;
+  --success: #4c9a6b;
+  --warning: #c9902f;
+  --error: #c0564a;
+  --tile: #ffffff;
+  --tile-line: #e7e4d9;
+  --mark-filter: none;
+  --stripe1: #edebde;
+  --stripe2: #e4e1d3;
+  --grad: linear-gradient(160deg, #2e4a40, #16211d);
+  --success-bg: #e3f3e9;
+  --error-bg: #fbeae7;
+  --warning-bg: #fbf1df;
+}
+
+[data-theme='dark'] {
+  --bg: #16211d;
+  --surface: #1e2b26;
+  --surface2: #243530;
+  --ink: #edebde;
+  --sub: #9ba49d;
+  --faint: #7e8a82;
+  --line: #2c3b35;
+  --line2: #3a4a43;
+  --brand: #9bbbad;
+  --brand-ink: #16211d;
+  --olive: #c2b48d;
+  --olive-deep: #c2b48d;
+  --sand: #243530;
+  --mint: #22322c;
+  --active-bg: #2a3b31;
+  --active-ink: #b9d2c6;
+  --success: #6fbf8e;
+  --warning: #e0b25c;
+  --error: #e08a7e;
+  --tile: #22362f;
+  --tile-line: #33463e;
+  --mark-filter: brightness(0) invert(0.94);
+  --stripe1: #22322c;
+  --stripe2: #1b2925;
+  --grad: linear-gradient(160deg, #22362f, #0f1815);
+  --success-bg: #1e3a2a;
+  --error-bg: #3a241f;
+  --warning-bg: #3a2e1a;
+}
+
+@keyframes rc-pulse {
+  0% {
+    transform: scale(0.35);
+    opacity: 0.55;
+  }
+  80% {
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes rc-core {
+  0%,
+  100% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes rc-sweep {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rc-fadein {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes rc-pop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes rc-rowin {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

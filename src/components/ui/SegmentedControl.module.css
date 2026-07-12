@@ -1,0 +1,35 @@
+.track {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--surface2);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 3px;
+}
+
+.option {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1;
+  background: transparent;
+  color: var(--sub);
+}
+
+.option[data-active='true'] {
+  background: var(--brand);
+  color: var(--brand-ink);
+}
+
+.sm {
+  padding: 6px 11px;
+  font-size: 12px;
+}
+
+.md {
+  padding: 8px 14px;
+  font-size: 12px;
+}

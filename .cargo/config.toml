@@ -1,0 +1,11 @@
+# Local vcpkg setup for crates/reclaim_core's `opencv` crate build script.
+# Cargo resolves .cargo/config.toml by walking up from the current working
+# directory, so this lives at the project root to cover both `cargo build`
+# invoked from here (via npm run build:core) and from inside crates/reclaim_core
+# directly. Adjust VCPKG_ROOT if vcpkg lives somewhere else on your machine.
+[env]
+VCPKG_ROOT = "C:/vcpkg"
+VCPKGRS_DYNAMIC = "1"
+VCPKGRS_TRIPLET = "x64-windows"
+LIBCLANG_PATH = "C:/tools/llvm19/bin"
+CLANG_PATH = "C:/tools/llvm19/bin/clang.exe"
